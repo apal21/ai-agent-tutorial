@@ -1,0 +1,29 @@
+{
+  "name": "mcp-tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx index.ts",
+    "build": "tsc",
+    "start": "node index.js"
+  },
+  "ts-node": {
+    "esm": true
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.71",
+    "@langchain/langgraph": "^0.4.5",
+    "@langchain/openai": "^0.6.7",
+    "zod": "^3.25.76"
+  }
+}
